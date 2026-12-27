@@ -2,5 +2,3 @@ versao: 1.0.5
 sha256: 808a4d355e04daec6aecd1dbf83aa1838cd3e04211edb637c5d7c7adedf90e54
 tamanho: 19211991
 
-
-
